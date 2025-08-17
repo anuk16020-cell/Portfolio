@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <!--
+    The viewport meta tag controls how a webpage is displayed on mobile devices.
+    "width=device-width" sets the width of the page to match the device’s screen.
+    "initial-scale=1" ensures the page loads at 100% zoom level.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume – Your Name</title>
+  <style>
+    /* ---------- Theme ---------- */
+    :root{
+      --bg:#ffffff;
+      --ink:#1f2937;           /* slate-800 */
+      --muted:#6b7280;         /* slate-500 */
+      --accent:#2563eb;        /* blue-600 */
+      --chip:#eef2ff;          /* indigo-50 */
+      --rule:#e5e7eb;          /* gray-200 */
+    }
+
+    /* ---------- Global ---------- */
+    html,body{ height:100%; }
+    body{
+      margin:0; background:var(--bg); color:var(--ink); font: 15px/1.55 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    *{ box-sizing:border-box; }
+    h1,h2,h3{ margin:0 0 .4rem; line-height:1.2; }
+    h1{ font-size: 28px; letter-spacing:.2px; }
+    h2{ font-size: 13px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
+    h3{ font-size: 16px; }
+    a{ color:var(--accent); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+    .muted{ color:var(--muted); }
+
+    /* ---------- Page Layout ---------- */
+    .page{ max-width: 900px; margin: 40px auto; padding: 28px; }
+    .header{ display:grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items:center; border-bottom:1px solid var(--rule); padding-bottom:18px; }
+    .id h1{ font-weight: 800; }
+    .title{ color:var(--muted); font-weight:600; margin-top:6px; }
+    .contact{ display:flex; flex-wrap:wrap; gap:10px 18px; justify-content:flex-end; font-size: 13px; }
+    .contact a{ color:inherit; }
+
+    .body{ display:grid; grid-template-columns: 1fr .36fr; gap:28px; margin-top:22px; }
+
+    /* ---------- Sections ---------- */
+    section{ margin-bottom:18px; }
+    .summary{ font-size: 14px; }
+
+    .item{ margin: 12px 0; }
+    .row{ display:flex; justify-content:space-between; gap:14px; }
+    .role{ font-weight:700; }
+    .org{ color:var(--muted); font-weight:600; }
+    .meta{ color:var(--muted); font-size: 13px; white-space:nowrap; }
+    ul{ margin:8px 0 0 18px; padding:0; }
+    li{ margin:6px 0; }
+
+    /* ---------- Chips / Tags ---------- */
+    .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+    .chip{ background:var(--chip); color:#3730a3; padding:6px 10px; border-radius:999px; font-size: 12px; font-weight:600; }
+
+    /* ---------- Sidebar Cards ---------- */
+    .card{ border:1px solid var(--rule); border-radius:14px; padding:14px; }
+    .list-compact{ list-style:none; margin:8px 0 0; padding:0; }
+    .list-compact li{ margin:8px 0; }
+
+    /* ---------- Footer rule ---------- */
+    .thin-rule{ height:1px; background:var(--rule); margin: 18px 0 12px; }
+
+    /* ---------- Print ---------- */
+    @page{ size: A4; margin: 12mm; }
+    @media print{
+      body{ background:#fff; }
+      .page{ margin:0; padding:0; max-width:none; }
+      a{ color:inherit; text-decoration:none; }
+      .body{ grid-template-columns: 1fr .42fr; gap:18px; }
+      .card{ border-color:#ddd; }
+      .chip{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    }
+
+    /* ---------- Small screens ---------- */
+    @media (max-width: 800px){
+      .header{ grid-template-columns: 1fr; gap:10px; }
+      .contact{ justify-content:flex-start; }
+      .body{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page" role="main">
+    <!-- Header -->
+    <header class="header">
+      <div class="id">
+        <h1>ANU KUMARI </h1>
+        <div class="title"> B.Tech Undergrad  • Web Developer</div>
+      </div>
+      <div class="contact">
+        <div>📍 New Delhi, IN</div>
+        <div>📞 +91-9625429116 </div>
+        <div>✉️ anuk16020@example.com</div>
+        <div>💻 <a href="https://github.com/anuk16020-cell" target="_blank" rel="noreferrer">github.com/yourhandle</a></div>
+        </div>
+        
+
+    <div class="body">
+      <!-- Main column -->
+      <div>
+        <section>
+          <h2>Professional Summary</h2>
+          <p class="summary">Motivated B.Tech student with hands-on experience building responsive web apps. Comfortable with the full web stack, from accessible, semantic HTML/CSS to modern JavaScript frameworks. Strong problem-solver, quick learner, and a collaborative team member.</p>
+        </section>
+
+        <section>
+          <h2>Experience</h2>
+
+          <div class="item">
+            <div class="row">
+             <div class="role">Part of a dramatics Society of NSUT-ASHWAMEDH</div>
+          </div>
+>       </section>
+
+      <section>
+          <h2>Education</h2>
+          <div class="item">
+            <div class="row">
+              <div>
+                <div class="role">B.Tech in Instrumentation and Control Engineering</div>
+                <div class="org">Netaji Subhas University of Technology (NSUT)</div>
+              </div>
+              <div class="meta">2024 – 2028</div>
+           </div>
+       </section>
+
+        <div class="thin-rule"></div>
+
+
+      <!-- Sidebar -->
+      <aside>
+        <section class="card">
+          <h2>Skills</h2>
+          <div class="chips" aria-label="Skills">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">Java Script</span>
+            <span class="chip">ReactJS</span>
+            <span class="chip">Tailwind CSS</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Canva</span>
+            <span class="chip">Python</span>
+            <span class="chip">Git</span>
+            <span class="chip">Github</span>
+            <span class="chip">NodeJS</span>
+           </div>
+        </section>
+
+       <section class="card">
+          <h2>Interests</h2>
+          <ul class="list-compact">
+            <li>Singing • Acting • Fitness/Sports</li>
+         </ul>
+        </section>
+      </aside>
+    </div>
+
+    <!-- Footer note (remove if not needed) -->
+    <footer class="muted" style="font-size:12px; margin-top:8px;">
+      References available on request • Last updated: Aug 17, 2025
+    </footer>
+  </main>
+</body>
+</html>
